@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Beranda</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-slate-950 text-slate-300 scroll-smooth">
+    <nav class="fixed w-full bg-red-700/80 px-5 py-4 backdrop-blur-md z-10">
+      <div
+        class="container mx-auto max-w-7xl flex justify-between items-center"
+      >
+        <div class="flex flex-rows items-center gap-2">
+          <p
+            class="py-2 px-4 text-xl font-bold text-red-800 bg-white rounded-lg"
+          >
+            P
+          </p>
+          <h1 class="text-2xl text-white font-bold">Portofolio</h1>
+        </div>
+
+        <a
+          href="javascript:void(0);"
+          class="text-2xl md:hidden cursor-pointer"
+          onclick="myFunction()"
+        >
+          <i class="fa fa-bars"></i>
+        </a>
+
+        <div
+          class="hidden md:flex flex-col md:flex-row absolute md:static top-full left-0 w-full md:w-auto text-base font-medium text-white bg-red-700 md:bg-transparent items-center gap-10 p-6 md:p-0 shadow-lg md:shadow-none transition-all duration-300"
+          id="hamburger"
+        >
+          <a href="#beranda" class="hover:text-yellow-400 duration-300"
+            >Beranda</a
+          >
+          <a href="#proyek" class="hover:text-yellow-400 duration-300"
+            >Proyek</a
+          >
+          <a href="#skills" class="hover:text-yellow-400 duration-300"
+            >Skills</a
+          >
+          <a href="#profile" class="hover:text-yellow-400 duration-300"
+            >Profile</a
+          >
+          <a
+            href="#sertifikat"
+            class="bg-yellow-500 py-3 px-6 text-red-700 font-semibold hover:bg-yellow-400 duration-300 rounded-full"
+            >Sertifikat</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div id="beranda"></div>
+      <section class="pt-40 pb-8 px-5">
+        <div class="container mx-auto max-w-7xl">
+          <div
+            class="flex flex-col-reverse md:flex-row items-center justify-between gap-12 md:gap-62.5"
+          >
+            <div
+              class="flex flex-col items-center md:items-start justify-center gap-2"
+            >
+              <div class="text flex flex-col gap-3 text-center md:text-left">
+                <p class="text-md font-medium">Halo, Saya Muhammad Al Rasyid</p>
+                <h1 class="text text-5xl font-bold">
+                  <span class="text-red-800">UI/UX</span> Design Specialist
+                </h1>
+                <p
+                  class="text-base font-normal mt-2 text-slate-300/80 max-w-xl"
+                >
+                  Saya spesialis dalam desain UI/UX, menciptakan pengalaman
+                  intuitif dan visual yang menarik melalui wireframe, pembuatan
+                  prototipe, sistem desain, dan pengujian kegunaan.
+                </p>
+              </div>
+              <div
+                class="flex flex-row justify-center md:justify-start gap-5 mt-4"
+                data-aos="fade-up"
+              >
+                <div
+                  class="bg-red-700 text-white px-6 py-4 flex flex-row items-center gap-2 rounded-lg transition ease-in-out duration-300 hover:bg-red-600 hover:scale-105 hover:-translate-y-1 cursor-pointer shadow-lg shadow-red-700/50"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-file-icon lucide-file"
+                  >
+                    <path
+                      d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"
+                    />
+                    <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                  </svg>
+                  <p class="font-medium">Download CV</p>
+                </div>
+
+                <a
+                  href="https://mail.google.com/mail/u/0/?to=rystostudio@gmail.com&fs=1&tf=cm"
+                  class="bg-white/5 border-2 border-white/40 hover:bg-white/15 px-8 py-4 rounded-lg font-medium duration-300 cursor-pointer"
+                  >Kontak</a
+                >
+              </div>
+            </div>
+            <img
+              data-aos="zoom-in"
+              src="./img-primary/rasyid_aii.png"
+              alt="profil"
+              class="p-4 border-2 border-red-800 w-100 h-100 object-cover rounded-full shadow-lg shadow-red-800/50"
+            />
+          </div>
+        </div>
+      </section>
+
+      <div id="proyek"></div>
+      <section class="mt-28 bg-slate-900 py-18 px-5">
+        <div class="container mx-auto max-w-7xl">
+          <div class="flex flex-col gap-2 text-slate-300">
+            <h1 class="text-2xl font-bold">Proyek Terpilih</h1>
+            <p class="text-base font-normal opacity-80">
+              Berbagai Proyek Terbaru dan Terupdate yang telah saya kembangkan
+            </p>
+          </div>
+
+          <!-- card -->
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center items-center mt-8 gap-6"
+          >
+            <!-- {{-- card 1 --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 sm:w-160 md:w-100 h-auto rounded-lg hover:shadow-md transition"
+            >
+              <img
+                src="https://cdn.dribbble.com/userupload/44231526/file/original-c5c7d42949fd8f76d6ea1107d29690c6.png?resize=1024x1024&vertical=center"
+                alt="gambar_1"
+                class="w-full h-50 object-cover rounded-t-lg"
+              />
+              <div class="flex flex-col gap-2 text-slate-300 mt-4.5 px-6 py-2">
+                <h1 class="text-xl font-bold">MurmerEats</h1>
+                <p class="text-base opacity-90 line-clamp-4 leading-relaxed">
+                  Platform berbasis aplikasi yang hadir sebagai solusi untuk
+                  membantu pengguna seperti pelajar dan pekerja dengan anggaran
+                  terbatas untuk menemukan makanan murah dan lezat (murmer) yang
+                  sesuai dengan anggaran mereka, dengan fitur-fitur seperti
+                  filter harga & jarak dan rekomendasi makanan yang sedang
+                  populer.
+                </p>
+              </div>
+              <div class="flex flex-row justify-between gap-8 px-6 pt-4 pb-6">
+                <div
+                  class="w-32.5 px-4 py-4 bg-gray-500 rounded-lg flex justify-center items-center"
+                >
+                  <p class="text-white/90 text-sm font-semibold">App</p>
+                </div>
+                <div
+                  class="w-62.5 px-4 py-4 bg-red-700 hover:bg-red-600 rounded-lg flex justify-center items-center"
+                >
+                  <a href="https://www.instagram.com/p/DMfxv9YBun1/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="font-medium text-white/90">
+                    Selengkapnya
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- {{-- card 1 selesai --}} -->
+
+            <!-- {{-- card 2 --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 sm:w-160 md:w-100 h-auto rounded-lg hover:shadow-md transition"
+            >
+              <img
+                src="https://media.licdn.com/dms/image/v2/D5622AQG1Vdw23itj2g/feedshare-shrink_2048_1536/B56Zo6VbPWKwAw-/0/1761915301039?e=1772064000&v=beta&t=dRmx6QJOiNrYVrS9zSp5pm5MtxxcGT3qetbiaZaZUdA"
+                alt="gambar_2"
+                class="w-full h-50 object-cover rounded-t-lg"
+              />
+              <div class="flex flex-col gap-2 text-slate-300 mt-4.5 px-6 py-2">
+                <h1 class="text-xl font-bold">TaniCerdas</h1>
+                <p class="text-base opacity-90 line-clamp-4 leading-relaxed">
+                  Solusi digital inklusif yang membantu petani belajar, berbagi,
+                  dan berkembang bersama melalui pelatihan interaktif, komunitas
+                  aktif, dan akses informasi pertanian terkini.
+                </p>
+              </div>
+              <div class="flex flex-row justify-between gap-8 px-6 pt-4 pb-6">
+                <div
+                  class="w-32.5 px-4 py-4 bg-gray-500 rounded-lg flex justify-center items-center"
+                >
+                  <p
+                    class="text-white/90 text-sm font-semibold whitespace-nowrap"
+                  >
+                    App
+                  </p>
+                </div>
+                <div
+                  class="w-62.5 px-4 py-4 bg-red-700 hover:bg-red-600 rounded-lg flex justify-center items-center"
+                >
+                  <a href="https://www.instagram.com/p/DQeUyrigRBx/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="font-medium text-white/90">
+                    Selengkapnya
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- {{-- card 2 selesai --}} -->
+
+            <!-- {{-- card 3 --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 sm:w-160 md:w-100 h-auto rounded-lg hover:shadow-md transition"
+            >
+              <img
+                src="https://cdn.dribbble.com/userupload/43842998/file/original-eeab76551c984e3e6da95b6209fcb27b.png?resize=1504x1504&vertical=center"
+                alt="gambar_3"
+                class="w-full h-50 object-cover rounded-t-lg"
+              />
+              <div class="flex flex-col gap-2 text-slate-300 mt-4.5 px-6 py-2">
+                <h1 class="text-xl font-bold">Lumine</h1>
+                <p class="text-base opacity-90 line-clamp-4 leading-relaxed">
+                  Platform streaming anime berbasis web yang dirancang untuk
+                  memberikan pengalaman menonton terbaik bagi para pecinta
+                  anime. Dengan antarmuka yang ramah pengguna dan fitur yang
+                  lengkap, pengguna dapat dengan mudah menemukan, menyimpan, dan
+                  menikmati anime favorit mereka kapan saja.
+                </p>
+              </div>
+              <div class="flex flex-row justify-between gap-8 px-6 pt-4 pb-6">
+                <div
+                  class="w-32.5 px-4 py-4 bg-gray-500 rounded-lg flex justify-center items-center"
+                >
+                  <p
+                    class="text-white/90 text-sm font-semibold whitespace-nowrap"
+                  >
+                    Web
+                  </p>
+                </div>
+                <div
+                  class="w-62.5 px-4 py-4 bg-red-700 hover:bg-red-600 rounded-lg flex justify-center items-center"
+                >
+                  <a href="https://www.instagram.com/p/DK7VNGGBcqV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="font-medium text-white/90">
+                    Selengkapnya
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- {{-- card 3 selesai --}} -->
+          </div>
+        </div>
+      </section>
+
+      <div id="skills"></div>
+      <section class="mt-24 py-8 px-5">
+        <div class="container mx-auto max-w-7xl">
+          <div class="flex justify-center">
+            <p class="text-2xl font-bold">Tools</p>
+          </div>
+
+          <div
+            class="grid grid-cols-2 md:grid-cols-4 justify-center items-stretch gap-6 mt-8 whitespace-nowrap"
+          >
+            <!-- {{-- card figma --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex justify-center items-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/figma.png" alt="figma" />
+              <p class="text-xl font-semibold">Figma</p>
+            </div>
+            <!-- {{-- card figma selesai --}} -->
+
+            <!-- {{-- card vsode --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex justify-center items-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/vscode.png" alt="vscode" />
+              <p class="text-xl font-semibold">VsCode</p>
+            </div>
+            <!-- {{-- card vsode selesai --}} -->
+
+            <!-- {{-- card sublime text --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex justify-center items-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/sublimetext.png" alt="SublimeText" />
+              <p class="text-xl font-semibold">Sublime Text</p>
+            </div>
+            <!-- {{-- card sublime text selesai --}} -->
+
+            <!-- {{-- card github --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex justify-center items-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/github.png" alt="github" />
+              <p class="text-xl font-semibold">Github</p>
+            </div>
+            <!-- {{-- card github selesai --}} -->
+
+            <!-- {{-- card netbeans --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex items-center justify-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/netbeans.png" alt="netbeans" />
+              <p class="text-xl font-semibold">NetBeans</p>
+            </div>
+            <!-- {{-- card netbeans selesai --}} -->
+
+            <!-- {{-- card dribble --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex items-center justify-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/dribble.png" alt="dribble" />
+              <p class="text-xl font-semibold">Dribble</p>
+            </div>
+            <!-- {{-- card dribble selesai --}} -->
+
+            <!-- {{-- card git --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex items-center justify-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/git.png" alt="git" />
+              <p class="text-xl font-semibold">Git</p>
+            </div>
+            <!-- {{-- card git selesai --}} -->
+
+            <!-- card android studio -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 flex items-center justify-center px-12 py-7 gap-3 rounded-lg hover:shadow-md transition"
+            >
+              <img src="img-tools/android-studio.png" alt="android-studio" />
+              <p class="text-xl font-semibold">Android Studio</p>
+            </div>
+            <!-- card android studio -->
+          </div>
+        </div>
+      </section>
+
+      <!-- {{-- progress bar skill --}} -->
+
+      <section class="mt-12 p-8">
+        <div class="contianer mx-auto max-w-7xl">
+          <p class="flex justify-center text-2xl font-bold">Skills</p>
+
+          <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8 mt-8">
+            <!-- {{-- card progress html --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 w-auto py-6 px-8 flex flex-col gap-4 rounded-lg transition"
+            >
+              <div class="flex flex-row items-center gap-2">
+                <img src="img-skills/html.png" alt="html" />
+                <p class="text-lg font-bold">HTML</p>
+              </div>
+              <div class="flex flex-row items-center gap-2">
+                <div class="bg-[#d9d9d9] w-full md:w-48 h-3 rounded-full">
+                  <div class="bg-green-500 w-36 h-3 rounded-l-full"></div>
+                </div>
+                <p class="text-lg font-medium">70%</p>
+              </div>
+            </div>
+            <!-- {{-- card progress html selesai --}} -->
+
+            <!-- {{-- progress css --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 w-auto py-6 px-8 flex flex-col gap-4 rounded-lg transition"
+            >
+              <div class="flex flex-row gap-2">
+                <img src="img-skills/css-3.png" alt="css" />
+                <p class="text-lg font-bold">CSS</p>
+              </div>
+              <div class="flex flex-row items-center gap-2">
+                <div class="bg-[#d9d9d9] w-full md:w-48 h-3 rounded-full">
+                  <div class="bg-green-500 w-28 h-3 rounded-l-full"></div>
+                </div>
+                <p class="text-lg font-medium">55%</p>
+              </div>
+            </div>
+            <!-- {{-- progress css selesai --}} -->
+
+            <!-- {{-- progress java --}} -->
+            <di
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 w-auto py-6 px-8 flex flex-col gap-4 rounded-lg transition"
+            >
+              <div class="flex flex-row gap-2">
+                <img src="img-skills/java.png" alt="java" />
+                <p class="text-lg font-bold">Java</p>
+              </div>
+              <div class="flex flex-row items-center gap-2">
+                <div class="bg-[#d9d9d9] w-full md:w-48 h-3 rounded-full">
+                  <div class="bg-green-500 w-12 h-3 rounded-l-full"></div>
+                </div>
+                <p class="text-lg font-medium">25%</p>
+              </div>
+            </di>
+            <!-- {{-- progress java selesai --}} -->
+
+            <!-- {{-- progress tailwind css --}} -->
+            <div
+              class="bg-white/10 hover:bg-white/15 border-2 border-white/50 w-auto py-6 px-8 flex flex-col gap-4 rounded-lg transition"
+            >
+              <div class="flex flex-row items-center gap-2">
+                <img src="img-skills/tailwind.png" alt="tailwind" />
+                <p class="text-lg font-bold">Tailwind CSS</p>
+              </div>
+              <div class="flex flex-row items-center gap-2">
+                <div class="bg-[#d9d9d9] w-full md:w-48 h-3 rounded-full">
+                  <div class="bg-green-500 w-20 h-3 rounded-l-full"></div>
+                </div>
+                <p class="text-lg font-medium">40%</p>
+              </div>
+            </div>
+            <!-- {{-- progress tailwind css selesai --}} -->
+          </div>
+        </div>
+      </section>
+
+      <div id="sertifikat"></div>
+      <!-- sertifikat -->
+      <section class="mt-16 py-8 px-5">
+        <div class="container mx-auto max-w-7xl">
+          <h1 class="flex justify-center text-2xl font-bold">Serifikat</h1>
+          <div class="flex justify-center items-center">
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center items-stretch gap-6 mt-8"
+            >
+              <!-- sertifikat 1 -->
+              <img
+                src="https://media.licdn.com/dms/image/v2/D562DAQFpRtsl8Nn4-g/profile-treasury-document-cover-images_480/B56Zlk3HEkI4BI-/0/1758333795294?e=1771171200&v=beta&t=leEEAFTN5umon3toQ9RFIZ8KXOLu5J_uCfxjoVn2GBU"
+                alt="serti_1"
+                class="object-cover rounded-lg"
+              />
+              <!-- sertifikat 1 selesai -->
+
+              <!-- sertifikat 2 -->
+              <img
+                src="https://media.licdn.com/dms/image/v2/D562DAQEq-YqJYb0FMA/profile-treasury-document-cover-images_480/B56Zlk6XCBJwBQ-/0/1758334646948?e=1771149600&v=beta&t=xj8H7n4vMf0461H1MdNfGuwA06Iplmeh3LAjnpUb3Y8"
+                alt="serti_1"
+                class="object-cover rounded-lg"
+              />
+              <!-- sertifikat 2 selesai -->
+
+              <!-- sertifikat 3 -->
+              <img
+                src="https://media.licdn.com/dms/image/v2/D562DAQEdyGhqba8PAA/profile-treasury-image-shrink_800_800/B56Zg67L1DHcAY-/0/1753335257770?e=1771171200&v=beta&t=BVFM0BdgLi6y2bZXwRJmco9DMWWqqnV2wUrBcSzY7eI"
+                alt="serti_1"
+                class="object-cover rounded-lg"
+              />
+              <!-- sertifikat 3 selesai -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- profile -->
+      <div id="profile"></div>
+      <section class="mt-14 py-10 px-5">
+        <div class="container mx-auto max-w-4xl">
+          <h1 class="text-2xl font-bold text-center mb-8">Profile</h1>
+
+          <div
+            class="flex flex-col md:flex-row items-center gap-8 bg-white/10 rounded-xl p-6 shadow-lg backdrop-blur-sm border border-white/10"
+          >
+            <!-- Foto Profil -->
+            <div class="shrink-0">
+              <img
+                src="./img-primary/rasyid_aii.png"
+                alt="Muhammad Al Rasyid"
+                class="p-2 w-32 h-32 md:w-40 md:h-40 object-cover rounded-full border-2 border-red-800 shadow-lg shadow-red-800/50"
+              />
+            </div>
+
+            <!-- Deskripsi Profil -->
+            <div class="text-center md:text-left">
+              <h2 class="text-xl font-bold text-white">Muhammad Al Rasyid</h2>
+              <p class="text-yellow-400 mt-1">UI/UX Design Specialist</p>
+              <p class="mt-3 text-slate-300/90 leading-relaxed">
+                Saya seorang desainer UI/UX yang fokus pada pengalaman pengguna
+                yang intuitif dan estetika visual yang menarik. Saya percaya
+                bahwa desain yang baik adalah solusi yang memadukan fungsi,
+                keindahan, dan empati terhadap pengguna.
+              </p>
+              <div class="mt-4 flex justify-center md:justify-start gap-3">
+                <a
+                  href="https://mail.google.com/mail/u/0/?to=rystostudio@gmail.com&fs=1&tf=cm"
+                  class="bg-red-700 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition duration-300"
+                  >Hubungi Saya</a
+                >
+                <a
+                  href="#"
+                  class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-lg border border-white/30 transition duration-300"
+                  >Lihat CV</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- profile selesai -->
+    </main>
+
+    <footer class="w-full bg-red-800/90 py-6 px-5 text-center text-white">
+      <div class="container mx-auto max-w-4xl">
+        <p class="text-sm">© 2025 Portofolio. All rights reserved.</p>
+        <div class="flex justify-center gap-5 mt-3">
+          <!-- Dribbble -->
+          <a
+            href="https://dribbble.com/RystoStudio_"
+            class="hover:text-yellow-400 transition duration-300"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94" />
+              <path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32" />
+              <path d="M8.56 2.75c4.37 6 6 9.42 8 17.72" />
+            </svg>
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            href="www.linkedin.com/in/muhammadalrasyid"
+            class="hover:text-yellow-400 transition duration-300"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+              />
+              <rect width="4" height="12" x="2" y="9" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+
+          <!-- Instagram -->
+          <a
+            href="https://www.instagram.com/rasyid_ux/s"
+            class="hover:text-yellow-400 transition duration-300"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://assets.codepen.io/16327/SplitText3.min.js"></script>
+    <script src="coba.js"></script>
+    <script>
+      function myFunction() {
+        var x = document.getElementById("hamburger");
+        if (x.classList.contains("hidden")) {
+          x.classList.remove("hidden");
+        } else {
+          x.classList.add("hidden");
+        }
+      }
+    </script>
+  </body>
+</html>

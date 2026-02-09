@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GSAP SplitText Demo</title>
+    
+    <style>
+      body {
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #111;
+        color: white;
+      }
+      
+      .container {
+        width: 80%;
+        font-size: 2rem;
+        font-weight: bold;
+      }
+      
+      /* Opsi: Agar saat loading teks tidak berantakan */
+      .text {
+        visibility: hidden; 
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="text">
+        Break apart html text into character, word, and/or lines for easy animation
+      </div>
+    </div>
+
+    <!-- 1. Load GSAP Core -->s
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- 2. Load SplitText (Versi Trial Khusus CodePen/Localhost) -->
+    <script src="https://assets.codepen.io/16327/SplitText3.min.js"></script>
+
+    <!-- 3. Load Script Anda -->
+    <script src="coba.js"></script>
+  </body>
+</html>
